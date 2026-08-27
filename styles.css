@@ -257,6 +257,22 @@ th {
 }
 tr:last-child td { border-bottom: 0; }
 
+.call-sheet {
+  font-size: 0.88rem;
+}
+.call-sheet th,
+.call-sheet td {
+  padding: 8px 10px;
+}
+.call-sheet td:nth-child(1) {
+  width: 2.2rem;
+  color: var(--ink-soft);
+}
+.call-sheet a[href^="tel:"] {
+  white-space: nowrap;
+  font-weight: 600;
+}
+
 .band {
   background: var(--paper-2);
   border-top: 1px solid var(--rule);
@@ -345,7 +361,39 @@ footer {
   color: var(--ink-soft);
 }
 footer strong { color: var(--ink); }
+.contact-line {
+  font-size: 1rem;
+  color: var(--ink);
+  margin: 0 0 10px;
+}
+.script {
+  background: var(--white);
+  border-left: 3px solid var(--accent);
+  padding: 14px 16px;
+  margin: 12px 0 20px;
+}
 
+.prep-cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  margin: 16px 0 28px;
+}
+.prep-card .when {
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 10px 0 4px;
+  font-weight: 600;
+}
+.prep-card .say {
+  font-size: 0.9rem;
+  color: var(--ink-soft);
+  border-top: 1px solid var(--rule);
+  padding-top: 8px;
+  margin: 8px 0 0;
+}
 .cite { font-size: 0.82rem; color: var(--ink-soft); }
 .toc {
   display: grid;
@@ -414,7 +462,7 @@ footer strong { color: var(--ink); }
 .source-list a { color: var(--accent); }
 
 @media (max-width: 860px) {
-  .hero, .grid-3, .grid-2, .check-grid, .sign-row, .line, .toc, .stats-row, .industry-index, .intake .row-2 {
+  .hero, .grid-3, .grid-2, .check-grid, .sign-row, .line, .toc, .stats-row, .industry-index, .intake .row-2, .prep-cards {
     grid-template-columns: 1fr;
   }
   nav { font-size: 0.78rem; gap: 10px; }

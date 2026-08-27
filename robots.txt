@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /outreach.html
+Disallow: /parc-company.html
+Disallow: /parc-ehs-specialist.html
+Disallow: /parc-ehs-work-sample.html
+Disallow: /parc-zoom-prep.html
