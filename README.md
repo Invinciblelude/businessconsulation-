@@ -12,4 +12,4 @@ python3 -m http.server 8788 --bind 127.0.0.1
 
 Then open http://127.0.0.1:8788/
 
-Private (noindex, not in public nav): `outreach.html` cold-call playbook. Do not send that URL to clients. PARC interview pages are also private.
+Private (noindex, not in public nav): `outreach.html` cold-call playbook. Do not send that URL to clients.
