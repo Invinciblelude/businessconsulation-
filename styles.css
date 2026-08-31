@@ -22,6 +22,7 @@ body {
   font-family: var(--sans);
   font-size: 17px;
   line-height: 1.55;
+  padding-bottom: 96px;
 }
 
 a { color: var(--accent); }
@@ -36,6 +37,7 @@ img { max-width: 100%; }
   display: flex;
   justify-content: space-between;
   align-items: center;
+  flex-wrap: wrap;
   gap: 24px;
   padding: 18px 0;
   border-bottom: 1px solid var(--rule);
@@ -309,6 +311,7 @@ blockquote {
   border: 1px solid var(--ink);
   padding: 28px;
   margin: 0 0 28px;
+  overflow-x: auto;
 }
 .form-sheet header {
   display: flex;
@@ -466,4 +469,9 @@ footer strong { color: var(--ink); }
     grid-template-columns: 1fr;
   }
   nav { font-size: 0.78rem; gap: 10px; }
+  .form-sheet, table {
+    display: block;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
 }
